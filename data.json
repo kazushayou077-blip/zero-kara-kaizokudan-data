@@ -135,10 +135,15 @@
       "name": "hi-chan",
       "role": "",
       "username": "hichan61029"
+    },
+    {
+      "name": "森口 博生",
+      "role": "戦闘員",
+      "username": "moriguri0339"
     }
   ],
   "day": 1,
-  "members": 20,
+  "members": 21,
   "stage": "出航準備中",
-  "treasure": 22000000
+  "treasure": 23000000
 }
